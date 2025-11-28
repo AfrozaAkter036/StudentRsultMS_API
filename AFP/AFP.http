@@ -1,0 +1,6 @@
+@AFP_HostAddress = http://localhost:5299
+
+GET {{AFP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
